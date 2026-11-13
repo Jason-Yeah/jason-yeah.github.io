@@ -1,0 +1,190 @@
+/* Local OFL fonts; provenance and licenses are in ../fonts/. */
+@font-face {
+  font-family: "Monocraft";
+  src: url("../fonts/monocraft/Monocraft-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fusion Pixel";
+  src: url("../fonts/fusion-pixel-12px-monospaced-zh_hans.otf.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* 01. Pale paper and semantic inks. No text stretching or CRT blur. */
+:root {
+  color-scheme: light;
+  --desk: #f1f1ed;
+  --paper: #fcfbf7;
+  --ink: #292d32;
+  --muted: #606674;
+  --line: #d9dbd5;
+  --blue: #245fb1;
+  --teal: #267568;
+  --violet: #7c449b;
+  --amber: #925c26;
+  --red: #b43242;
+  --font: "Monocraft", "Fusion Pixel", "Courier New", "Microsoft YaHei", monospace;
+  --font-detail: "Fusion Pixel", "Courier New", "Microsoft YaHei", monospace;
+  font-family: var(--font);
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-padding-top: 24px; }
+body { margin: 0; color: var(--ink); background: var(--desk); font-size: 18px; line-height: 1.8; }
+button, input { font: inherit; color: inherit; border-radius: 0; }
+button { cursor: pointer; }
+a { color: var(--blue); text-decoration: underline; text-underline-offset: .22em; overflow-wrap: anywhere; }
+a:hover { color: var(--violet); text-decoration-style: dashed; }
+a:focus-visible, button:focus-visible, input:focus-visible, pre:focus-visible { outline: 2px dashed var(--blue); outline-offset: 4px; }
+::selection { color: var(--paper); background: var(--violet); }
+p { margin: 0 0 18px; overflow-wrap: anywhere; }
+strong { font: 400 1.333333em/1.35 var(--font-detail); }
+.page { position: relative; max-width: 1040px; min-height: calc(100svh - 48px); margin: 24px auto; padding: 28px 64px 20px; background: var(--paper); border: 1px solid #e1e3dc; }
+.page::before, .page::after { content: ""; position: absolute; inset-block: 0; width: 16px; background: radial-gradient(circle at 50% 18px, var(--desk) 2.5px, transparent 3px) 0 0 / 100% 36px repeat-y; pointer-events: none; }
+.page::before { left: 0; }
+.page::after { right: 0; }
+.skip-link { position: fixed; z-index: 20; top: -100px; left: 12px; padding: 8px 16px; background: var(--paper); border: 1px solid var(--blue); }
+.skip-link:focus { top: 10px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* 02. A small introduction and links, rather than a long landing page. */
+.identity-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+#language-toggle { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; padding: 8px; background: transparent; border: 0; color: var(--muted); }
+#language-toggle svg { display: block; }
+#language-toggle:hover { color: var(--violet); background: #eeeaf3; }
+h1 { min-width: 0; margin: 0; font-size: 54px; line-height: 1.4; font-weight: 400; }
+.pixel-name { display: block; width: 270px; max-width: 100%; height: auto; aspect-ratio: 45 / 13; }
+.hero-summary { max-width: 800px; margin-bottom: 16px; }
+.hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-bottom: 24px; }
+.hero-links a { font-size: 18px; }
+.hero-links .email-link { color: var(--teal); }
+.page-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 4px 0 16px; }
+.page-nav a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+.nav-icon { display: block; flex: 0 0 18px; }
+.update-time { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 8px; margin: 6px 0 24px; color: var(--muted); font: 12px/1.8 var(--font-detail); }
+a[data-view="about"], a[data-view="info"] { color: var(--violet); }
+a[data-view="research"] { color: var(--blue); }
+a[data-view="projects"] { color: var(--teal); }
+a[data-view="awards"] { color: var(--amber); }
+a[data-view="contact"] { color: var(--violet); }
+a[data-view="help"] { color: var(--muted); }
+.page-nav a:hover, .page-nav a[aria-current="page"] { text-decoration: underline; }
+
+/* 03. The page IS the terminal: no window titlebar, frame or nested scroller. */
+.terminal { position: relative; min-height: max(560px, calc(100svh - 360px)); padding-top: 20px; }
+.terminal-screen, .terminal-output { min-width: 0; }
+.terminal-lines { min-width: 0; white-space: normal; overflow-wrap: anywhere; font-size: 18px; line-height: 1.8; user-select: text; }
+.terminal-line { min-height: 1.8em; white-space: pre-wrap; }
+.terminal-line.directory { color: var(--blue); }
+.terminal-line.error { color: var(--red); }
+.terminal-line.command { color: var(--muted); }
+.terminal-input-line { margin: 0; padding: 0; border: 0; background: transparent; font: inherit; }
+.prompt-head { white-space: pre-wrap; }
+.prompt-branch, .prompt-symbol { color: #185abd; }
+.prompt-user { color: #bb303a; }
+.prompt-dollar { color: #8645ad; }
+.prompt-path { color: var(--muted); }
+.prompt-command { display: flex; align-items: center; gap: 8px; min-height: 32px; }
+.prompt-symbol { white-space: nowrap; }
+.terminal-input-line input { flex: 1; min-width: 0; margin: 0; padding: 0; border: 0; outline: none; background: transparent; font: inherit; caret-color: var(--violet); }
+.terminal-input-line input:focus-visible { outline: none; }
+.terminal-command-history { margin-bottom: 12px; }
+.prompt-command-history { display: flex; gap: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.markdown-heading { color: var(--violet); }
+.markdown-marker { color: var(--blue); margin-right: .55em; }
+
+/* 04. Terminal documents: every view uses the same data and renderer. */
+.terminal-document { isolation: isolate; margin-bottom: 36px; }
+.view-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 8px 0 28px; }
+.view-heading h2 { margin: 0; font-size: 27px; font-weight: 400; line-height: 1.5; color: var(--violet); }
+.view-heading a { flex-shrink: 0; font: 12px/1.8 var(--font-detail); }
+.terminal-document section { margin: 0 0 32px; }
+.terminal-document h3 { position: relative; margin: 0 0 16px; font: 400 24px/1.5 var(--font-detail); color: var(--teal); }
+/* Up to eight original sigils, drawn behind text; pointer/selection never blocked. */
+.enchant-burst { position: absolute; inset: 0 0 auto; height: 0; z-index: -1; pointer-events: none; user-select: none; }
+.enchant-rune { position: absolute; top: -8px; width: var(--size); height: var(--size); opacity: 0; will-change: transform, opacity; animation: enchant-rise var(--duration) cubic-bezier(.28, .35, .55, 1) var(--delay) both; }
+.enchant-rune svg { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+/* One continuous transform interpolation: no stepped child animation or speed
+   changes at intermediate position keyframes. The pixel artwork stays static. */
+@keyframes enchant-rise {
+  0% { opacity: 0; transform: translate3d(0, 4px, 0); }
+  12% { opacity: .95; }
+  80% { opacity: .95; }
+  100% { opacity: 0; transform: translate3d(var(--drift), calc(-1 * var(--rise)), 0); }
+}
+.terminal-document ul { margin: 0; padding-left: 22px; }
+.terminal-document li { margin-bottom: 14px; padding-left: 4px; overflow-wrap: anywhere; }
+.terminal-document li::marker { color: var(--muted); }
+.entry-list { list-style: none; padding-left: 0 !important; }
+.entry-list li { padding-left: 0; margin-bottom: 28px; }
+.entry-title { color: var(--blue); }
+.entry-meta { margin: 5px 0 8px; color: var(--teal); font: 12px/1.8 var(--font-detail); }
+.entry-description { margin: 0; }
+.section-note { margin-top: 18px; color: var(--muted); font: 12px/1.8 var(--font-detail); }
+.copy-controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; font: 12px/1.8 var(--font-detail); }
+.copy-controls button { padding: 0; border: 0; color: var(--violet); background: transparent; }
+.copy-controls span { color: var(--teal); }
+
+/* 05. File viewer. Foreground and highlight must have identical font metrics. */
+body:has(.vim-viewer:not([hidden])) { overflow: hidden; }
+.vim-viewer { position: fixed; z-index: 30; inset: 32px max(24px, calc((100vw - 1040px) / 2)); display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 0 0 100vmax #e8eae4e8; }
+.vim-topline, .vim-status { display: flex; justify-content: space-between; gap: 12px; padding: 9px 14px; background: #eeefe9; font: 12px/1.5 var(--font-detail); }
+.vim-topline { border-bottom: 1px solid var(--line); }
+.vim-topline span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.vim-topline span:nth-child(2) { margin-left: auto; white-space: nowrap; color: var(--teal); }
+#vim-close { padding: 0; border: 0; background: transparent; color: var(--red); }
+.vim-status { flex-wrap: wrap; border-top: 1px solid var(--line); }
+.vim-code { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.vim-code pre { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 18px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 18px/1.8 var(--font); tab-size: 2; }
+.vim-code #vim-highlight { overflow: hidden; pointer-events: none; color: var(--ink); }
+.vim-code #vim-content { z-index: 1; background: transparent; color: transparent; -webkit-text-fill-color: transparent; caret-color: var(--violet); outline: none; user-select: text; }
+.vim-code #vim-content::selection { background: #7a64aa44; color: transparent; }
+.vim-ex-command { width: min(220px, 65vw); min-width: 80px; padding: 1px 5px; border: 1px solid var(--line); background: var(--paper); }
+.syn-heading, .syn-keyword { color: var(--violet); }
+.syn-string, .syn-list { color: var(--teal); }
+.syn-number, .syn-emphasis { color: var(--amber); }
+.syn-quote, .syn-comment, .syn-marker { color: var(--muted); }
+
+/* 06. Small screens, reduced motion, printing. */
+footer { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 16px; border-top: 1px dashed var(--line); color: var(--muted); font: 12px/1.8 var(--font-detail); }
+footer a { margin-left: auto; }
+@media (max-width: 1080px) {
+  .page { margin: 16px; padding-inline: 48px; }
+}
+@media (max-width: 700px) {
+  .page { margin: 0; min-height: 100svh; padding: 20px 24px; border: 0; }
+  .page::before, .page::after { width: 8px; background-size: 100% 36px; }
+  h1 { font-size: 45px; }
+  .hero-links { gap: 8px 16px; }
+  .page-nav { gap: 10px 18px; }
+  .terminal { min-height: max(580px, calc(100svh - 360px)); }
+  .view-heading { align-items: start; }
+  .view-heading h2 { font-size: 27px; }
+  .terminal-document h3 { font-size: 24px; }
+  .vim-viewer { inset: 8px; }
+  .vim-code pre { padding: 12px; }
+  .footer-note { display: none; }
+}
+@media (max-width: 370px) {
+  .page { padding-inline: 20px; }
+  h1 { font-size: 36px; }
+  .identity-row { gap: 8px; }
+  .pixel-name { width: 225px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enchant-burst { display: none; }
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
+@media print {
+  body { background: white; color: black; }
+  .page { margin: 0; padding: 0; border: 0; background: white; }
+  .page::before, .page::after, .skip-link, #language-toggle, .page-nav, .terminal-screen, .vim-viewer, .copy-controls, footer { display: none; }
+  .terminal { min-height: 0; }
+  .terminal-document section { break-inside: avoid; }
+  a { color: black; }
+}

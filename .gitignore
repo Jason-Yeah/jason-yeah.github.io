@@ -3,3 +3,14 @@ Thumbs.db
 .env
 .env.*
 node_modules/
+*.log
+coverage/
+test-results/
+playwright-report/
+/ref.*
+
+# Local development only; the site runs without Node.js.
+/tests/
+/package.json
+/package-lock.json
+/resource/**/README.md
