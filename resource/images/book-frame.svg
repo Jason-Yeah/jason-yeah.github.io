@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" shape-rendering="crispEdges">
+  <!-- Original pixel-book frame. Nine-slice at 12px; centre is not painted by CSS. -->
+  <path fill="#38271d" d="M8 0h80v4h4v4h4v80h-4v4h-4v4H8v-4H4v-4H0V8h4V4h4z"/>
+  <path fill="#75432b" d="M8 4h80v4h4v80h-4v4H8v-4H4V8h4z"/>
+  <path fill="#a86840" d="M12 4h72v2H12zM6 10h2v76H6zM8 8h4v2H8z"/>
+  <path fill="#54301f" d="M88 10h4v76h-4zM10 88h78v4H10z"/>
+  <path fill="#c48b53" d="M12 8h72v2H12zM8 12h2v72H8z"/>
+  <path fill="#ad8651" d="M12 10h72v2H12zM10 12h2v72h-2z"/>
+  <path fill="#cbb286" d="M84 12h4v72h-4zM12 84h72v4H12z"/>
+  <path fill="#fff9e7" d="M12 12h72v72H12z"/>
+  <path fill="#e9dab8" d="M12 10h4v2h-4zM80 10h4v4h2v4h-2v-2h-2v-4h-2zM84 78h2v6h-4v2h-6v-2h4v-2h4zM12 82h2v2h4v2h-6z"/>
+  <path fill="#967043" d="M84 22h1v54h-1zM22 84h54v1H22z"/>
+  <path fill="#8c5233" d="M4 24h2v8H4zM4 60h2v10H4zM90 30h2v10h-2zM90 66h2v6h-2z"/>
+</svg>

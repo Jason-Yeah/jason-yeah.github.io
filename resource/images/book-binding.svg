@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8" height="24" viewBox="0 0 8 24" shape-rendering="crispEdges">
+  <!-- Original red-brown pixel stitches, vertically repeatable. -->
+  <path fill="#ceb58d" d="M2 6h3v2H2zM2 16h3v2H2z"/>
+  <path fill="#833f2d" d="M3 5h3v2H3zM2 7h2v9H2zM3 16h3v2H3z"/>
+  <path fill="#b45b3c" d="M2 6h2v9H2zM3 15h3v1H3z"/>
+</svg>

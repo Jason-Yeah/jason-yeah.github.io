@@ -120,7 +120,7 @@
       title: t('Pages & reset', '页面导航与重置'),
       paragraphs: [t('Click a navigation link or type the corresponding command. Both open the same page; links inside a page open the original external sources.', '点击导航链接或输入对应命令，均可打开同一页面；页面内的成果及项目链接指向原始外部来源。')],
       items: [
-        t('index — Restore the initial homepage; clear output and command history, reset to ~, and keep the current language.', 'index — 恢复初始首页，清空输出和命令历史，目录重置为 ~，保留当前语言。'),
+        t('index — Restore the initial homepage; clear output and command history, reset to /, and keep the current language.', 'index — 恢复初始首页，清空输出和命令历史，目录重置为 /，保留当前语言。'),
         t('home — Return home while keeping the working directory and command history.', 'home — 返回首页，保留当前工作目录和命令历史。'),
         t('about — A short personal introduction.', 'about — 简短的个人介绍。'),
         t('research — Research interests, paper, and patent links.', 'research — 研究方向、论文与专利链接。'),
@@ -128,14 +128,14 @@
         t('awards — Competition awards and qualifications.', 'awards — 竞赛荣誉与资格简介。'),
         t('contact — University email, email copy, and GitHub.', 'contact — 学院邮箱、邮箱复制与 GitHub。'),
         t('info — Full profile, including publications, projects, awards, and skills.', 'info — 包含研究成果、项目、荣誉与技能的完整个人档案。'),
-        t('help — Show this guide. intr, introduction, and person are aliases for info.', 'help — 显示本说明。intr、introduction、person 均为 info 的兼容别名。'),
+        t('help — Show commands, shortcuts, and usage notes.', 'help — 查看命令、快捷键和使用说明。'),
       ],
     },
     shell: {
       title: t('Repository browser', '仓库浏览与文件查看'),
       items: [
         t('ls [-a] [-l] [path] — List directories; prj/ contains public repositories, bin/ lists commands.', 'ls [-a] [-l] [路径] — 浏览目录；prj/ 是公开仓库，bin/ 是命令列表。'),
-        t('cd <path> — Change directory; supports ., .., ~ and relative paths.', 'cd <路径> — 切换目录，支持 .、..、~ 和相对路径。'),
+        t('cd <path> — Change directory; supports ., .., / and relative paths.', 'cd <路径> — 切换目录，支持 .、..、/ 和相对路径。'),
         t('tree [path] — Show a directory tree (up to three levels).', 'tree [路径] — 展示目录树（最多三级）。'),
         t('pwd — Show the virtual working directory. whoami — Show the user name.', 'pwd — 显示当前虚拟目录。whoami — 显示用户名。'),
         t('cat <file> / vim <file> — Read a public file after cd prj/<repository>.', 'cat <文件> / vim <文件> — 先 cd prj/<仓库>，再读取公开文件。'),
@@ -147,7 +147,8 @@
       title: t('Shortcuts & boundaries', '快捷键与说明'),
       items: [
         t('Click a page link or type its command — both open the same view and URL.', '点击页面链接或输入对应命令，打开相同的内容与网址。'),
-        t('Tab completes commands and paths; ↑/↓ browse history; && runs commands in sequence.', 'Tab 补全命令与路径；↑/↓ 浏览历史；&& 顺序执行多条命令。'),
+        t('Tab completes unique matches or lists candidates below the prompt, wrapping onto more rows as needed. Typing or Escape hides the list.', 'Tab 自动补全唯一匹配，或在输入行下方横向显示候选，放不下自动换行；编辑输入或按 Escape 收起。'),
+        t('↑/↓ browse command history; && runs commands in sequence. Shift+Tab moves focus backwards.', '↑/↓ 浏览命令历史；&& 顺序执行多条命令；Shift+Tab 向前一个控件移动焦点。'),
         t('Ctrl+L clears the transcript; Ctrl+C clears the current input when no text is selected.', 'Ctrl+L 清空输出；没有选中文本时，Ctrl+C 清空当前输入。'),
         t('Vim: hjkl/arrows move, v/V select, y/yy copy, / or ? search, :q exits.', 'Vim：hjkl/方向键移动、v/V 选择、y/yy 复制、/ 或 ? 搜索、:q 退出。'),
         t('This is a read-only browser, not a real shell. GitHub browsing needs network access and is subject to API limits.', '这是只读浏览器，不是真实 Shell。GitHub 仓库浏览需要联网，并受 API 限流影响。'),

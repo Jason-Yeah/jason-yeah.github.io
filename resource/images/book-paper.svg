@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" shape-rendering="crispEdges">
+  <!-- Original low-contrast parchment tile; no Minecraft game texture. -->
+  <path fill="#fff9e7" d="M0 0h128v128H0z"/>
+  <g fill="#f1e4c3" opacity=".24">
+    <path d="M8 16h8v-4h12v4h8v8h4v12h-8v4H16v-4H8z"/>
+    <path d="M76 62h12v-4h12v6h8v10h-4v8H92v4H80v-6h-8V68h4z"/>
+    <path d="M12 102h12v-4h12v8h6v10H30v4H16v-6h-4z"/>
+  </g>
+  <g fill="#fffdf4" opacity=".6">
+    <path d="M58 8h16v4h8v16h-6v8H60v-4h-8V16h6z"/>
+    <path d="M22 54h18v4h10v16h-8v6H24v-4h-8V62h6z"/>
+    <path d="M66 100h14v-4h14v8h8v12h-6v6H78v-6H66z"/>
+  </g>
+</svg>

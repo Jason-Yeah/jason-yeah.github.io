@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="white"/><text x="10" y="46" fill="black" font-family="Times New Roman,serif" font-size="38">JY</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Original pixel book item with a gold J. No game texture or font dependency. -->
+  <path fill="#34271f" d="M8 2h16v2h4v4h2v18h-2v4H8v-2H4V8h2V4h2z"/>
+  <path fill="#fff0c8" d="M8 10h18v16h-2v2H8v-2H6V14h2z"/>
+  <path fill="#d3b381" d="M8 24h18v2H8zM10 28h14v2H10z"/>
+  <path fill="#a35737" d="M8 4h16v2h2v16h-2v2H8v-2H6V8h2z"/>
+  <path fill="#703d2c" d="M6 8h4v14H6zM10 22h14v2H10z"/>
+  <path fill="#c0804c" d="M10 4h14v2H10zM10 6h2v14h-2z"/>
+  <path fill="#f5d990" d="M12 8h10v2H12zM18 10h2v8h-2zM12 14h2v4h-2zM14 18h4v2h-4z"/>
+</svg>

@@ -4,7 +4,6 @@
   'use strict';
   const active = new Set();
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const supported = new Set(['research', 'projects', 'awards']);
   // Original low-resolution marks. No Minecraft texture files are distributed.
   const glyphs = [
     ['00011000', '00100100', '00100000', '00100000', '00111000', '00001000', '01001000', '00110000'],
@@ -42,7 +41,7 @@
   }
   function play(host, view) {
     clear();
-    if (!supported.has(view) || reduced.matches || document.hidden) return;
+    if (view === 'home' || !Object.hasOwn(window.JasonSite.pages, view) || reduced.matches || document.hidden) return;
     const headings = [...host.querySelectorAll('section h3')].filter(heading => {
       const bounds = heading.getBoundingClientRect();
       return bounds.top >= 36 && bounds.bottom <= innerHeight - 12;

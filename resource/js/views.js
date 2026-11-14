@@ -3,8 +3,7 @@
   'use strict';
   const site = window.JasonSite;
   const { t, pages, sections } = site;
-  const aliases = { intr: 'info', introduction: 'info', person: 'info' };
-  site.resolveView = value => Object.hasOwn(pages, value) ? value : (Object.hasOwn(aliases, value) ? aliases[value] : null);
+  site.resolveView = value => Object.hasOwn(pages, value) ? value : null;
   const readView = () => {
     const url = new URL(location.href);
     // A fragment route is portable for file://, where query pushState is restricted.
