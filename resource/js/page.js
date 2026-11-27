@@ -25,6 +25,9 @@
     document.querySelector('#vim-viewer').setAttribute('aria-label', t('Read-only file viewer', '只读文件查看器'));
     document.querySelector('#vim-ex-command').setAttribute('aria-label', t('Vim command', 'Vim 命令'));
     document.querySelector('#vim-close').setAttribute('aria-label', t('Close file viewer', '关闭文件查看器'));
+    document.querySelector('#usage-before').textContent = t('Type or click ', '输入或点击 ');
+    document.querySelector('#usage-after').textContent = t(' for usage instructions.', ' 查看使用说明。');
+    document.querySelector('#language-code').textContent = t('CN', 'EN');
     const toggle = document.querySelector('#language-toggle');
     const switchLabel = t('Switch to Chinese', '切换为英文');
     toggle.setAttribute('aria-label', switchLabel);

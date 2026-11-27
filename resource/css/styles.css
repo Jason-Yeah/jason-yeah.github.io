@@ -66,8 +66,8 @@ strong { font: 400 1.333333em/1.35 var(--font-detail); }
 
 /* 02. A small introduction and links, rather than a long landing page. */
 .identity-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-#language-toggle { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; padding: 8px; background: transparent; border: 0; color: var(--muted); }
-#language-toggle svg { display: block; }
+#language-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: 0 0 auto; min-width: 64px; height: 44px; padding: 8px; background: transparent; border: 0; color: var(--muted); font: 12px/1.8 var(--font-detail); }
+#language-toggle svg { display: block; width: 20px; height: 20px; }
 #language-toggle:hover { color: var(--violet); background: #eeeaf3; }
 h1 { min-width: 0; margin: 0; font-size: 54px; line-height: 1.4; font-weight: 400; }
 .pixel-name { display: block; width: 270px; max-width: 100%; height: auto; aspect-ratio: 45 / 13; }
@@ -86,6 +86,7 @@ a[data-view="awards"] { color: var(--amber); }
 a[data-view="contact"] { color: var(--violet); }
 a[data-view="help"] { color: var(--muted); }
 .page-nav a:hover, .page-nav a[aria-current="page"] { text-decoration: underline; }
+.usage-hint { margin: 0; color: var(--muted); font: 12px/1.8 var(--font-detail); }
 
 /* 03. The page IS the terminal: no window titlebar, frame or nested scroller. */
 .terminal { position: relative; min-height: max(560px, calc(100svh - 360px)); padding-top: 20px; }
@@ -211,7 +212,7 @@ footer a { margin-left: auto; }
 @media print {
   body { background: white; color: black; }
   .page { margin: 0; padding: 0; border: 0; border-image: none; background: white; }
-  .page::before, .page::after, .skip-link, #language-toggle, .page-nav, .terminal-screen, .vim-viewer, .copy-controls, footer { display: none; }
+  .page::before, .page::after, .skip-link, #language-toggle, .page-nav, .usage-hint, .terminal-screen, .vim-viewer, .copy-controls, footer { display: none; }
   .terminal { min-height: 0; }
   .terminal-document section { break-inside: avoid; }
   a { color: black; }
