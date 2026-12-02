@@ -116,6 +116,30 @@
         { title: 'GitHub / Jason-Yeah', href: site.profile.github },
       ],
     },
+    recommendationsIntro: {
+      paragraphs: [t('Recommended reading for learning — I have read every book listed below.', '学习书籍推荐，以下书籍本人均已阅读。')],
+    },
+    booksOS: {
+      title: t('OS / Systems', 'OS / 系统基础'),
+      entries: [
+        { title: t("Computer Systems: A Programmer’s Perspective (CSAPP)", '深入理解计算机系统（CSAPP）'), href: 'https://csapp.cs.cmu.edu/' },
+        { title: 'xv6: a simple, Unix-like teaching operating system', href: 'https://pdos.csail.mit.edu/6.1810/2025/xv6.html' },
+      ],
+    },
+    booksCpp: {
+      title: t('C++ Development / Design Patterns', 'C++ 开发 / 设计模式'),
+      entries: [
+        { title: 'Effective C++', href: 'https://www.aristeia.com/books.html' },
+        { title: '大话设计模式' },
+      ],
+    },
+    booksNetworking: {
+      title: t('Network Programming', '网络编程'),
+      entries: [
+        { title: 'TCP/IP 网络编程 — 尹圣雨' },
+        { title: 'Linux 高性能服务器编程 — 游双' },
+      ],
+    },
     help: {
       title: t('Pages & reset', '页面导航与重置'),
       paragraphs: [t('Click a navigation link or type the corresponding command. Both open the same page; links inside a page open the original external sources.', '点击导航链接或输入对应命令，均可打开同一页面；页面内的成果及项目链接指向原始外部来源。')],
@@ -128,6 +152,7 @@
         t('awards — Competition awards and qualifications.', 'awards — 竞赛荣誉与资格简介。'),
         t('contact — University email, email copy, and GitHub.', 'contact — 学院邮箱、邮箱复制与 GitHub。'),
         t('info — Full profile, including publications, projects, awards, and skills.', 'info — 包含研究成果、项目、荣誉与技能的完整个人档案。'),
+        t('recommendations — Recommended books, grouped by topic.', 'recommendations — 按主题分类的推荐书籍。'),
         t('help — Show commands, shortcuts, and usage notes.', 'help — 查看命令、快捷键和使用说明。'),
       ],
     },
@@ -163,6 +188,7 @@
     awards: { title: t('Awards', '荣誉与资格'), sections: ['awards'] },
     contact: { title: t('Contact', '联系我'), sections: ['contact'] },
     info: { title: t('Info', '完整档案'), sections: ['bio', 'interests', 'research', 'awards', 'projects', 'experience', 'skills', 'contact'] },
+    recommendations: { title: t('Recommendations', '推荐'), sections: ['recommendationsIntro', 'booksOS', 'booksCpp', 'booksNetworking'] },
     help: { title: t('Help', '操作说明'), sections: ['help', 'shell', 'shortcuts'] },
   };
 })();

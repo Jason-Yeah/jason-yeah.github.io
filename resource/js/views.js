@@ -34,7 +34,7 @@
     const data = sections[key];
     const section = element('section');
     section.dataset.section = key;
-    section.append(element('h3', `## ${data.title}`));
+    if (data.title) section.append(element('h3', `## ${data.title}`));
     for (const text of data.paragraphs || []) section.append(element('p', text));
     if (data.items) {
       const ul = element('ul');
