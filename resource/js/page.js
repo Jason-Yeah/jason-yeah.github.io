@@ -36,7 +36,7 @@
       const url = new URL(location.href);
       if (site.isEnglish) url.searchParams.set('lang', 'zh');
       else url.searchParams.delete('lang');
-      location.href = url.href;
+      location.replace(url.href);
     });
     let timer;
     document.addEventListener('click', async event => {

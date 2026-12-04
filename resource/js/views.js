@@ -6,7 +6,7 @@
   site.resolveView = value => Object.hasOwn(pages, value) ? value : null;
   const readView = () => {
     const url = new URL(location.href);
-    // A fragment route is portable for file://, where query pushState is restricted.
+    // A fragment route keeps local file:// previews portable.
     return new URLSearchParams(url.hash.replace(/^#/, '')).get('view') || url.searchParams.get('view') || 'home';
   };
   site.viewHref = view => {
@@ -101,7 +101,9 @@
       const resolved = site.resolveView(view);
       if (!resolved) return;
       const href = site.viewHref(resolved);
-      if (href !== location.href) history.pushState(null, '', href);
+      // Navigation replaces this document's view, not the browser history entry.
+      // Back (including mobile swipe-back) should leave the site, not replay commands.
+      if (href !== location.href) history.replaceState(null, '', href);
       render();
       window.scrollTo({ top: 0, behavior: 'instant' });
       site.enchant.play(host, resolved);

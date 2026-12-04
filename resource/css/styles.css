@@ -97,13 +97,12 @@ a[data-view="help"] { color: var(--muted); }
 .terminal-line.error { color: var(--red); }
 .terminal-line.command { color: var(--muted); }
 .terminal-input-line { margin: 0; padding: 0; border: 0; background: transparent; font: inherit; }
-.prompt-head { white-space: pre-wrap; }
-.prompt-branch, .prompt-symbol { color: #3f5794; }
-.prompt-user { color: #a34d3e; }
-.prompt-dollar { color: #7d438e; }
-.prompt-path { color: var(--muted); }
+.prompt-user { color: #805a9b; }
+.prompt-separator { color: var(--muted); }
+.prompt-dollar { color: #777; }
+.prompt-path { color: var(--blue); }
 .prompt-command { display: flex; align-items: center; gap: 8px; min-height: 32px; }
-.prompt-symbol { white-space: nowrap; }
+.prompt-symbol { flex: 0 1 auto; min-width: 0; max-width: 60%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .terminal-input-line input { flex: 1; min-width: 0; margin: 0; padding: 0; border: 0; outline: none; background: transparent; font: inherit; caret-color: var(--violet); }
 .terminal-input-line input:focus-visible { outline: none; }
 /* A 3px visual caret; the real input still owns text, selection, scrolling and IME. */
@@ -122,6 +121,7 @@ a[data-view="help"] { color: var(--muted); }
 .completion-item.directory { color: var(--blue); }
 .terminal-command-history { margin-bottom: 12px; }
 .prompt-command-history { display: flex; gap: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.prompt-history-text { flex: 1; min-width: 0; }
 .markdown-heading { color: var(--violet); }
 .markdown-marker { color: var(--blue); margin-right: .55em; }
 

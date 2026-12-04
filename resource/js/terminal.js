@@ -27,13 +27,11 @@ window.JasonSite.initTerminal = function initTerminal() {
   const setPrompt = () => { promptPath.textContent = promptLocation(); };
   const addCommandLine = command => {
     const line = document.createElement('div'); line.className = 'terminal-command-history';
-    const head = document.createElement('div'); head.className = 'prompt-head';
-    [['prompt-branch', '┌──('], ['prompt-user', 'jason@jason'], ['prompt-branch', ')-['], ['prompt-path', promptLocation()], ['prompt-branch', ']']].forEach(([className, text]) => { const span = document.createElement('span'); span.className = className; span.textContent = text; head.append(span); });
     const row = document.createElement('div'); row.className = 'prompt-command-history';
-    const symbol = document.createElement('span'); symbol.className = 'prompt-symbol'; symbol.textContent = '└─';
-    const dollar = document.createElement('span'); dollar.className = 'prompt-dollar'; dollar.textContent = '$'; symbol.append(dollar);
-    const text = document.createElement('span'); text.textContent = command;
-    row.append(symbol, text); line.append(head, row); lines.insertBefore(line, form); lines.scrollTop = lines.scrollHeight;
+    const symbol = document.createElement('span'); symbol.className = 'prompt-symbol';
+    [['prompt-user', 'jason'], ['prompt-separator', ':'], ['prompt-path', promptLocation()], ['prompt-dollar', '$']].forEach(([className, text]) => { const span = document.createElement('span'); span.className = className; span.textContent = text; symbol.append(span); });
+    const text = document.createElement('span'); text.className = 'prompt-history-text'; text.textContent = command;
+    row.append(symbol, text); line.append(row); lines.insertBefore(line, form); lines.scrollTop = lines.scrollHeight;
   };
   const clearScreen = () => { completion.clear(); lines.replaceChildren(form); input.focus({ preventScroll: true }); };
   const builtinCommands = ['index', 'ls', 'cd', 'cat', 'vim', 'clear', 'pwd', 'whoami', 'tree', ...Object.keys(site.pages)];
