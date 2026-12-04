@@ -12,22 +12,25 @@
   <meta name="twitter:card" content="summary">
   <title>Jason Ye | Personal Website</title>
   <link rel="icon" href="resource/images/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="stylesheet" href="resource/css/styles.css?v=46">
-  <!-- Ordered classic scripts: no build step; file:// previews remain supported. -->
+  <link rel="stylesheet" href="resource/css/styles.css?v=47">
+  <!-- Ordered classic scripts: no build step; serve over HTTP to load Markdown. -->
   <script defer src="resource/js/i18n.js?v=25"></script>
-  <script defer src="resource/js/content.js?v=9"></script>
+  <script defer src="resource/js/content.js?v=11"></script>
+  <script defer src="resource/js/vendor/marked.js?v=18.4.0"></script>
+  <script defer src="resource/js/vendor/purify.min.js?v=3.5.1"></script>
+  <script defer src="resource/js/markdown.js?v=1"></script>
   <script defer src="resource/js/pixel-art.js?v=4"></script>
   <script defer src="resource/js/page.js?v=31"></script>
   <script defer src="resource/js/github.js?v=25"></script>
   <script defer src="resource/js/syntax.js?v=23"></script>
   <script defer src="resource/js/vim.js?v=25"></script>
-  <script defer src="resource/js/icons.js?v=3"></script>
+  <script defer src="resource/js/icons.js?v=4"></script>
   <script defer src="resource/js/enchant.js?v=4"></script>
-  <script defer src="resource/js/views.js?v=6"></script>
+  <script defer src="resource/js/views.js?v=7"></script>
   <script defer src="resource/js/terminal-caret.js?v=1"></script>
   <script defer src="resource/js/terminal-completion.js?v=1"></script>
   <script defer src="resource/js/terminal.js?v=34"></script>
-  <script defer src="resource/js/main.js?v=25"></script>
+  <script defer src="resource/js/main.js?v=26"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,7 +40,7 @@
         <h1>Jason Ye</h1>
         <button id="language-toggle" type="button" aria-label="Switch to Chinese" title="Switch to Chinese"><span id="language-code" aria-hidden="true">CN</span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></button>
       </div>
-      <p class="update-time"><span id="update-label">Last updated:</span> <time id="last-updated" datetime="2026-11-13">2026-11-13</time></p>
+      <p class="update-time"><span id="update-label">Last updated:</span> <time id="last-updated" datetime="2026-12-05">2026-12-05</time></p>
       <p class="hero-summary">M.S. student at Xidian University. Intrusion detection, cybersecurity, AI agent security, and hands-on systems development.</p>
       <div class="hero-links"><a class="email-link" href="mailto:zisenye@stu.xidian.edu.cn">zisenye@stu.xidian.edu.cn</a><a href="https://github.com/Jason-Yeah" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
       <nav class="page-nav" aria-label="Pages">
@@ -47,7 +50,7 @@
         <a href="?view=awards" data-view="awards">Awards</a>
         <a href="?view=contact" data-view="contact">Contact</a>
         <a href="?view=info" data-view="info">Info</a>
-        <a href="?view=recommendations" data-view="recommendations">Recommendations</a>
+        <a href="?view=book" data-view="book">Book</a>
         <a href="?view=help" data-view="help">Help</a>
       </nav>
       <p class="usage-hint"><span id="usage-before">Type or click </span><a href="?view=help" data-view="help">help</a><span id="usage-after"> for usage instructions.</span></p>

@@ -132,6 +132,16 @@ a[data-view="help"] { color: var(--muted); }
 .view-heading a { flex-shrink: 0; font: 12px/1.8 var(--font-detail); }
 .terminal-document section { margin: 0 0 32px; }
 .terminal-document h3 { position: relative; margin: 0 0 16px; font: 400 24px/1.5 var(--font-detail); color: var(--teal); }
+/* Markdown blocks share the same book typography as the surrounding UI. */
+.markdown-body > :last-child { margin-bottom: 0; }
+.markdown-body h4, .markdown-body h5, .markdown-body h6 { margin: 20px 0 12px; font-size: 18px; font-weight: 400; color: var(--violet); }
+.markdown-body code { font: inherit; color: var(--violet); }
+.markdown-body pre { max-width: 100%; overflow-x: auto; padding: 12px; border: 1px solid var(--line); }
+.markdown-body blockquote { margin: 18px 0; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+.markdown-body table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.markdown-body th, .markdown-body td { padding: 6px 12px; border: 1px solid var(--line); }
+.markdown-body li > p { margin-bottom: 10px; }
+.content-status { color: var(--muted); }
 /* Up to eight original sigils, drawn behind text; pointer/selection never blocked. */
 .enchant-burst { position: absolute; inset: 0 0 auto; height: 0; z-index: -1; pointer-events: none; user-select: none; }
 .enchant-rune { position: absolute; top: -8px; width: var(--size); height: var(--size); opacity: 0; will-change: transform, opacity; animation: enchant-rise var(--duration) cubic-bezier(.28, .35, .55, 1) var(--delay) both; }

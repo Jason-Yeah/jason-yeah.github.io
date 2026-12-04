@@ -1,4 +1,4 @@
-// Deferred classic scripts preserve file:// preview support without a build step.
+// Deferred classic scripts need no build step. Serve over HTTP for Markdown fetches.
 // Dependencies are loaded in order by index.html; each file isolates its own state.
 (() => {
   'use strict';
