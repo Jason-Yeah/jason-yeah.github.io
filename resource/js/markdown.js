@@ -3,13 +3,14 @@
   'use strict';
   const site = window.JasonSite;
   const cache = new Map();
-  site.loadMarkdown = key => {
+  site.loadMarkdown = (key, { priority = 'auto' } = {}) => {
     if (!/^[a-z][a-z-]*$/.test(key)) return Promise.reject(new Error('Invalid content key'));
     const path = `content/${site.isEnglish ? 'en' : 'zh'}/${key}.md`;
     if (!cache.has(path)) {
       const request = (async () => {
         if (location.protocol === 'file:') throw new Error('HTTP preview required');
-        const response = await fetch(path, { cache: 'no-cache' });
+        // Honor the HTTP cache instead of forcing a network revalidation per visit.
+        const response = await fetch(path, { priority });
         if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
         return response.text();
       })();
@@ -18,6 +19,15 @@
       request.catch(() => { if (cache.get(path) === request) cache.delete(path); });
     }
     return cache.get(path);
+  };
+  site.preloadMarkdown = () => {
+    if (location.protocol === 'file:') return;
+    const keys = new Set(Object.values(site.pages).flatMap(page => page.sections));
+    // Small, shared text blocks; prefetch only the active language. The same
+    // promises serve navigation, so concurrent loads never duplicate requests.
+    for (const key of keys) {
+      void site.loadMarkdown(key, { priority: 'low' }).catch(() => {});
+    }
   };
   site.renderMarkdown = text => {
     const html = window.marked.parse(text, { gfm: true, breaks: false, async: false });

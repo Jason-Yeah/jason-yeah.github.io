@@ -78,7 +78,7 @@
       const loading = element('p', t('Loading…', '正在加载…'), 'content-status');
       host.append(loading); host.setAttribute('aria-busy', 'true');
       try {
-        const texts = await Promise.all(data.sections.map(site.loadMarkdown));
+        const texts = await Promise.all(data.sections.map(key => site.loadMarkdown(key, { priority: 'high' })));
         // A slower previous request must never overwrite the current page.
         if (currentRevision !== revision) return;
         const sections = data.sections.map((key, index) => renderSection(key, texts[index]));
